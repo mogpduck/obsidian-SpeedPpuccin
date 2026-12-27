@@ -653,6 +653,8 @@ settings:
     --callout-padding: 0;
     --callout-title-padding: var(--size-4-2);
     --callout-content-padding: var(--size-4-2);
+    /* Obsidian 1.16+ indents callout content; line it up with the title text */
+    --callout-content-indent: calc(var(--icon-size) + var(--size-4-2) * 2);
     --background-modifier-active: hsla(var(--color-accent-hsl), 0.1);
     --pdf-background: var(--background-primary);
     --pdf-dark-opacity: 1;
